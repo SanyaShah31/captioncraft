@@ -310,14 +310,28 @@ button[kind="secondary"]:hover,
 }
 
 /* ---- Selectbox ---- */
-.stSelectbox > div > div {
+.stSelectbox > div > div,
+div[data-testid="stSelectbox"] > div > div {
     background: #FFFFFF !important;
     border: 1px solid rgba(31, 59, 46, 0.2) !important;
     border-radius: 12px !important;
     color: #1F3B2E !important;
 }
 
-.stSelectbox > div > div:focus-within {
+div[data-testid="stSelectbox"] input,
+div[data-testid="stSelectbox"] input::placeholder,
+div[data-testid="stSelectbox"] span,
+div[data-testid="stSelectbox"] button,
+div[data-testid="stSelectbox"] svg,
+.stSelectbox [data-baseweb="select"],
+.stSelectbox [data-baseweb="select"] * {
+    color: #1F3B2E !important;
+    -webkit-text-fill-color: #1F3B2E !important;
+    fill: #1F3B2E !important;
+}
+
+.stSelectbox > div > div:focus-within,
+div[data-testid="stSelectbox"] > div > div:focus-within {
     border-color: #CBB3EB !important;
     box-shadow: 0 0 0 2px rgba(203, 179, 235, 0.45) !important;
 }
@@ -352,12 +366,27 @@ button[kind="secondary"]:hover,
 }
 
 /* ---- Expander ---- */
-.streamlit-expanderHeader {
+.streamlit-expanderHeader,
+div[data-testid="stExpander"] summary {
     background: #FFFFFF !important;
-    border: 1px solid rgba(31, 59, 46, 0.16) !important;
     border-radius: 12px !important;
     color: #1F3B2E !important;
     font-weight: 600 !important;
+}
+
+div[data-testid="stExpander"] details {
+    border: 1px solid rgba(31, 59, 46, 0.18) !important;
+    border-radius: 12px !important;
+}
+
+.stApp div[data-testid="stExpander"] summary,
+.stApp div[data-testid="stExpander"] summary p,
+.stApp div[data-testid="stExpander"] summary span,
+.stApp div[data-testid="stExpander"] summary svg,
+section[data-testid="stSidebar"] div[data-testid="stExpander"] summary p {
+    color: #1F3B2E !important;
+    -webkit-text-fill-color: #1F3B2E !important;
+    fill: #1F3B2E !important;
 }
 
 /* ---- Stat Cards ---- */
