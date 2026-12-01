@@ -157,6 +157,10 @@ section[data-testid="stSidebar"] div[data-testid="stAlert"] {
     border: 1px solid rgba(203, 179, 235, 0.35) !important;
     border-radius: 10px !important;
 }
+section[data-testid="stSidebar"] div[data-testid="stAlert"] div[data-testid="stAlertContainer"] {
+    background-color: transparent !important;
+    color: #FFFFFF !important;
+}
 section[data-testid="stSidebar"] div[data-testid="stAlert"] p {
     color: #FFFFFF !important;
     font-weight: 600 !important;
